@@ -1,0 +1,49 @@
+﻿@page
+@model MyLibraryFront.Pages.Jigsaws.DetailsModel
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h1>Details</h1>
+
+<div>
+    <h4>Jigsaw</h4>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Jigsaw.Name)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Jigsaw.Name)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Jigsaw.Brand)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Jigsaw.Brand)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Jigsaw.Pieces)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Jigsaw.Pieces)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Jigsaw.Finished)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Jigsaw.Finished)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Jigsaw.Owner)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Jigsaw.Owner)
+        </dd>
+    </dl>
+</div>
+<div>
+    <a asp-page="./Edit" asp-route-id="@Model.Jigsaw.Id">Edit</a> |
+    <a asp-page="./Index">Back to List</a>
+</div>

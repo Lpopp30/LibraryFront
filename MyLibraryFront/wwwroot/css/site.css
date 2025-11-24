@@ -1,0 +1,72 @@
+html {
+    font-size: 14px;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+    position: relative;
+    min-height: 100%;
+}
+
+body {
+    margin-bottom: 60px;
+}
+
+.Indput {
+    width: 8%;
+}
+
+/*.Sort {
+    max-width: 40px;
+}
+
+    .Sort a::before {
+        content: '';
+        border-bottom: 200px solid rgb(255, 0, 0);
+        border-left: 120px solid transparent;
+        border-right: 120px solid transparent;
+    }
+    .Sort a:hover::before {
+        transform: translate(-50%, -50%) scale(1.1);
+    }
+
+
+    
+        
+
+*/
+
+
+
+.Sort a {
+    font-family: sans-serif;
+    font-weight: bold;
+    text-decoration: none;
+    color: #fff;
+    font-size: 1.2rem;
+    position: relative;
+    top: 15px;
+    left: 5%;
+}
+
+        .Sort a::before {
+            content: '';
+            border-top: 10px solid rgb(0, 0, 0);
+            border-left: 6px solid transparent;
+            border-right: 6px solid transparent;
+            s transform: translate(-50%, -50%);
+            z-index: 4;
+        }
+
+        .Sort a:hover::before {
+            transform: translate(-50%, -50%) scale(1.1);
+        }

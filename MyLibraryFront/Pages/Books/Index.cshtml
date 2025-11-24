@@ -1,0 +1,183 @@
+﻿@page
+@model MyLibraryFront.Pages.Books.IndexModel
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-page="Create">Create New</a>
+    <form method="get">
+        <label for="Filters">Filter</label>
+
+        <select class="Indput" name="Filter" id="Filters" onchange="this.form.submit()">
+            <option value="">None</option>
+            <option value="Titel">Titel</option>
+            <option value="Writer">Writer</option>
+            <option value="Date">Date</option>
+            <option value="Genre">Genre</option>
+            <option value="Series">Series</option>
+            <option value="SeriesNumber">SeriesNumber</option>
+            <option value="Rating">Rating</option>
+            <option value="Pages">Pages</option>
+            <option value="Owner">Owner</option>
+        </select>
+        <input class="Indput" accept="text" id="Value" name="Value" value="@Model.Value" />
+    </form>
+</p>
+<table class="table ">
+    <thead >
+        <tr>
+            <th>
+                <div class="Sort">
+                @Html.DisplayNameFor(model => model.Book[0].Titel)
+                    <a asp-page="./Index"
+                       asp-route-Sort="Titel"
+                       asp-route-Order="@(Model.Order == "Asc" ? "Desc" : "Asc")"
+                        asp-route-Filter="@Model.Filter"
+                        asp-route-Value="@Model.Value">
+                       @(Model.Sort == "Titel" ? (Model.Order == "Asc" ? "▲" : "▼"): "")
+                    </a>
+                </div>
+            </th>
+            <th>
+                <div class="Sort">
+                    @Html.DisplayNameFor(model => model.Book[0].Writer)
+                    <a asp-page="./Index"
+                       asp-route-Sort="Writer"
+                       asp-route-Order="@(Model.Order == "Asc" ? "Desc" : "Asc")"
+                       asp-route-Filter="@Model.Filter"
+                       asp-route-Value="@Model.Value">
+                        @(Model.Sort == "Writer" ? (Model.Order == "Asc" ? "▲" : "▼") : "")
+                    </a>
+                </div>
+            </th>
+            <th>
+                <div class="Sort">
+                    @Html.DisplayNameFor(model => model.Book[0].Date)
+                    <a asp-page="./Index"
+                       asp-route-Sort="Date"
+                       asp-route-Order="@(Model.Order == "Asc" ? "Desc" : "Asc")"
+                       asp-route-Filter="@Model.Filter"
+                       asp-route-Value="@Model.Value">
+                        @(Model.Sort == "Date" ? (Model.Order == "Asc" ? "▲" : "▼") : "")
+                    </a>
+                </div>
+            </th>
+            <th>
+                <div class="Sort">
+                    @Html.DisplayNameFor(model => model.Book[0].Genre)
+                    <a asp-page="./Index"
+                       asp-route-Sort="Genre"
+                       asp-route-Order="@(Model.Order == "Asc" ? "Desc" : "Asc")"
+                       asp-route-Filter="@Model.Filter"
+                       asp-route-Value="@Model.Value">
+                        @(Model.Sort == "Genre" ? (Model.Order == "Asc" ? "▲" : "▼") : "")
+                    </a>
+                </div>
+            </th>
+            <th>
+                <div class="Sort">
+                    @Html.DisplayNameFor(model => model.Book[0].Series)
+                    <a asp-page="./Index"
+                       asp-route-Sort="Series"
+                       asp-route-Order="@(Model.Order == "Asc" ? "Desc" : "Asc")"
+                       asp-route-Filter="@Model.Filter"
+                       asp-route-Value="@Model.Value">
+                        @(Model.Sort == "Series" ? (Model.Order == "Asc" ? "▲" : "▼") : "")
+                    </a>
+                </div>
+            </th>
+            <th>
+                <div class="Sort">
+                    @Html.DisplayNameFor(model => model.Book[0].SeriesNumber)
+                    <a asp-page="./Index"
+                       asp-route-Sort="SeriesNumber"
+                       asp-route-Order="@(Model.Order == "Asc" ? "Desc" : "Asc")"
+                       asp-route-Filter="@Model.Filter"
+                       asp-route-Value="@Model.Value">
+                        @(Model.Sort == "SeriesNumber" ? (Model.Order == "Asc" ? "▲" : "▼") : "")
+                    </a>
+                </div>
+            </th>
+            <th>
+                <div class="Sort">
+                    @Html.DisplayNameFor(model => model.Book[0].Rating)
+                    <a asp-page="./Index"
+                       asp-route-Sort="Rating"
+                       asp-route-Order="@(Model.Order == "Asc" ? "Desc" : "Asc")"
+                       asp-route-Filter="@Model.Filter"
+                       asp-route-Value="@Model.Value">
+                        @(Model.Sort == "Rating" ? (Model.Order == "Asc" ? "▲" : "▼") : "")
+                    </a>
+                </div>
+            </th>
+            <th>
+                <div class="Sort">
+                    @Html.DisplayNameFor(model => model.Book[0].Pages)
+                    <a asp-page="./Index"
+                       asp-route-Sort="Pages"
+                       asp-route-Order="@(Model.Order == "Asc" ? "Desc" : "Asc")"
+                       asp-route-Filter="@Model.Filter"
+                       asp-route-Value="@Model.Value">
+                        @(Model.Sort == "Pages" ? (Model.Order == "Asc" ? "▲" : "▼") : "")
+                    </a>
+                </div>
+            </th>
+            <th>
+                <div class="Sort">
+                    @Html.DisplayNameFor(model => model.Book[0].Owner)
+                    <a asp-page="./Index"
+                       asp-route-Sort="Owner"
+                       asp-route-Order="@(Model.Order == "Asc" ? "Desc" : "Asc")"
+                       asp-route-Filter="@Model.Filter"
+                       asp-route-Value="@Model.Value">
+                        @(Model.Sort == "Owner" ? (Model.Order == "Asc" ? "▲" : "▼") : "")
+                    </a>
+                </div>
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model.Book) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Titel)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Writer)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Date)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Genre)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Series)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.SeriesNumber)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Rating)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Pages)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Owner)
+            </td>
+            <td>
+                <a asp-page="./Edit" asp-route-id="@item.Id">Edit</a> |
+                <a asp-page="./Details" asp-route-id="@item.Id">Details</a> |
+                <a asp-page="./Delete" asp-route-id="@item.Id">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
+

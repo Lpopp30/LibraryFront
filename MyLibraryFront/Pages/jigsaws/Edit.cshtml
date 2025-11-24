@@ -1,0 +1,65 @@
+﻿@page
+@model MyLibraryFront.Pages.jigsaws.EditModel
+
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<h1>Edit</h1>
+
+<h4>Jigsaw</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="Jigsaw.Id" />
+            <div class="form-group">
+                <label asp-for="Jigsaw.Name" class="control-label"></label>
+                <input asp-for="Jigsaw.Name" class="form-control" />
+                <span asp-validation-for="Jigsaw.Name" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Jigsaw.Brand" class="control-label"></label>
+                <input asp-for="Jigsaw.Brand" class="form-control" />
+                <span asp-validation-for="Jigsaw.Brand" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Jigsaw.Pieces" class="control-label"></label>
+                <input asp-for="Jigsaw.Pieces" class="form-control" />
+                <span asp-validation-for="Jigsaw.Pieces" class="text-danger"></span>
+            </div>
+            <div class="form-group form-check">
+
+                <!-- Hidden field ensures unchecked box posts false -->
+                <input type="hidden" asp-for="Jigsaw.Finished" value="false" />
+
+                <!-- Checkbox bound properly to the model -->
+                <input class="form-check-input" asp-for="Jigsaw.Finished" />
+
+                <label class="form-check-label" asp-for="Jigsaw.Finished">
+                    @Html.DisplayNameFor(model => model.Jigsaw.Finished) 
+                </label>
+
+                <span asp-validation-for="Jigsaw.Finished" class="text-danger"></span>
+                
+            </div>
+            <div class="form-group">
+                <label asp-for="Jigsaw.Owner" class="control-label"></label>
+                <input asp-for="Jigsaw.Owner" class="form-control" />
+                <span asp-validation-for="Jigsaw.Owner" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-page="./Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

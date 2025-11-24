@@ -1,0 +1,118 @@
+﻿@page
+@model MyLibraryFront.Pages.Jigsaws.IndexModel
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-page="Create">Create New</a>
+    <form method="get">
+        <label for="Filters">Filter</label>
+
+        <select class="Indput" name="Filter" id="Filters" onchange="this.form.submit()">
+            <option value="">None</option>
+            <option value="Name">Name</option>
+            <option value="Brand">Brand</option>
+            <option value="Pieces">Pieces</option>
+            <option value="Finished">Finished</option>
+            <option value="Owner">Owner</option>
+        </select>
+        <input class="Indput" accept="text" id="Value" name="Value" value="@Model.Value" />
+    </form>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                <div class="Sort">
+                    @Html.DisplayNameFor(model => model.Jigsaw[0].Name)
+                    <a asp-page="./Index"
+                       asp-route-Sort="Name"
+                       asp-route-Order="@(Model.Order == "Asc" ? "Desc" : "Asc")"
+                       asp-route-Filter="@Model.Filter"
+                       asp-route-Value="@Model.Value">
+                        @(Model.Sort == "Name" ? (Model.Order == "Asc" ? "▲" : "▼") : "")
+                    </a>
+                </div>
+            </th>
+            <th>
+                <div class="Sort">
+                    @Html.DisplayNameFor(model => model.Jigsaw[0].Brand)
+                    <a asp-page="./Index"
+                       asp-route-Sort="Brand"
+                       asp-route-Order="@(Model.Order == "Asc" ? "Desc" : "Asc")"
+                       asp-route-Filter="@Model.Filter"
+                       asp-route-Value="@Model.Value">
+                        @(Model.Sort == "Brand" ? (Model.Order == "Asc" ? "▲" : "▼") : "")
+                    </a>
+                </div>
+            </th>
+            <th>
+                <div class="Sort">
+                    @Html.DisplayNameFor(model => model.Jigsaw[0].Pieces)
+                    <a asp-page="./Index"
+                       asp-route-Sort="Pieces"
+                       asp-route-Order="@(Model.Order == "Asc" ? "Desc" : "Asc")"
+                       asp-route-Filter="@Model.Filter"
+                       asp-route-Value="@Model.Value">
+                        @(Model.Sort == "Pieces" ? (Model.Order == "Asc" ? "▲" : "▼") : "")
+                    </a>
+                </div>
+            </th>
+            <th>
+                <div class="Sort">
+                    @Html.DisplayNameFor(model => model.Jigsaw[0].Finished)
+                    <a asp-page="./Index"
+                       asp-route-Sort="Finished"
+                       asp-route-Order="@(Model.Order == "Asc" ? "Desc" : "Asc")"
+                       asp-route-Filter="@Model.Filter"
+                       asp-route-Value="@Model.Value">
+                        @(Model.Sort == "Finished" ? (Model.Order == "Asc" ? "▲" : "▼") : "")
+                    </a>
+                </div>
+            </th>
+            <th>
+                <div class="Sort">
+                    @Html.DisplayNameFor(model => model.Jigsaw[0].Owner)
+                    <a asp-page="./Index"
+                       asp-route-Sort="Owner"
+                       asp-route-Order="@(Model.Order == "Asc" ? "Desc" : "Asc")"
+                       asp-route-Filter="@Model.Filter"
+                       asp-route-Value="@Model.Value">
+                        @(Model.Sort == "Owner" ? (Model.Order == "Asc" ? "▲" : "▼") : "")
+                    </a>
+                </div>
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model.Jigsaw) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Name)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Brand)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Pieces)
+            </td>
+            <td>
+                    <input type="checkbox" disabled @(item.Finished == true ? "checked" : "") />
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Owner)
+            </td>
+            <td>
+                <a asp-page="./Edit" asp-route-id="@item.Id">Edit</a> |
+                <a asp-page="./Details" asp-route-id="@item.Id">Details</a> |
+                <a asp-page="./Delete" asp-route-id="@item.Id">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

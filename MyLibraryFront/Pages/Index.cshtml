@@ -1,0 +1,14 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">My Library Management</h1>
+
+    <p>This application helps you manage your personal library of books and jigsaw puzzles. You can add, edit, and delete entries for both books and jigsaws.</p>
+    <a asp-page="/Books/Index">Manage Books</a>
+    <a asp-page="/Jigsaws/Index">Manage Jigsaws</a>
+   
+</div>
