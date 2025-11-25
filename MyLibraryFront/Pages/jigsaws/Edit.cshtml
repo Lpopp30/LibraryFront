@@ -7,6 +7,15 @@
 
 <h1>Edit</h1>
 
+@if (TempData["DebugFinished"] != null)
+{
+    <div class="alert alert-info">@TempData["DebugFinished"]</div>
+}
+@if (TempData["ModelErrors"] != null)
+{
+    <div class="alert alert-danger">@TempData["ModelErrors"]</div>
+}
+
 <h4>Jigsaw</h4>
 <hr />
 <div class="row">
@@ -30,9 +39,6 @@
                 <span asp-validation-for="Jigsaw.Pieces" class="text-danger"></span>
             </div>
             <div class="form-group form-check">
-
-                <!-- Hidden field ensures unchecked box posts false -->
-                <input type="hidden" asp-for="Jigsaw.Finished" value="false" />
 
                 <!-- Checkbox bound properly to the model -->
                 <input class="form-check-input" asp-for="Jigsaw.Finished" />

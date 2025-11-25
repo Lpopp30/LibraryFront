@@ -43,8 +43,22 @@ namespace MyLibraryFront.Pages.jigsaws
         // For more information, see https://aka.ms/RazorPagesCRUD.
         public async Task<IActionResult> OnPostAsync()
         {
+            // Diagnostic: capture what was posted and what model binding produced
+            var formValue = Request.Form["Jigsaw.Finished"].ToString();
+            ModelState.TryGetValue("Jigsaw.Finished", out var msEntry);
+            var msAttempted = msEntry?.AttemptedValue;
+            var msErrors = msEntry == null ? "" : string.Join(";", msEntry.Errors.Select(e => string.IsNullOrEmpty(e.ErrorMessage) ? e.Exception?.Message : e.ErrorMessage));
+            TempData["DebugFinished"] = $"Form:{formValue} Bound:{Jigsaw?.Finished} ModelStateAttempted:{msAttempted} ModelStateErrors:{msErrors}";
+
             if (!ModelState.IsValid)
             {
+                var errors = string.Join(" | ", ModelState.Values
+                    .SelectMany(v => v.Errors)
+                    .Select(e => string.IsNullOrEmpty(e.ErrorMessage) ? e.Exception?.Message : e.ErrorMessage));
+                if (!string.IsNullOrEmpty(errors))
+                {
+                    TempData["ModelErrors"] = errors;
+                }
                 return Page();
             }
 

@@ -44,7 +44,6 @@ namespace MyLibraryFront.Pages.Jigsaws
                     "Brand" => query.Where(b => b.Brand.Contains(Value)),
                     "Pieces" => query.Where(b => b.Pieces.ToString().Contains(Value)),
                     "Finished" => query.Where(b => b.Finished.ToString().Contains(Value)),
-                    
                     "Owner" => query.Where(b => b.Owner.Contains(Value)),
                     _ => query
                 };
