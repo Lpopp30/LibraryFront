@@ -60,6 +60,11 @@
                 <span asp-validation-for="Book.Owner" class="text-danger"></span>
             </div>
             <div class="form-group">
+                <label asp-for="Book.CoverId" class="control-label"></label>
+                <input asp-for="Book.CoverId" class="form-control" />
+                <span asp-validation-for="Book.CoverId" class="text-danger"></span>
+            </div>
+            <div class="form-group">
                 <input type="submit" value="Save" class="btn btn-primary" />
             </div>
         </form>

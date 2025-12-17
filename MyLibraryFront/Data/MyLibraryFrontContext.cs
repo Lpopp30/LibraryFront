@@ -15,7 +15,9 @@ namespace MyLibraryFront.Data
 
         }
         public DbSet<Jigsaws> Jigsaws { get; set; }
-        public DbSet<books> books { get; set; } 
-        
+        public DbSet<books> books { get; set; }
+
+
+
     }
 }

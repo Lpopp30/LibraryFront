@@ -6,6 +6,7 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore.Migrations.Operations;
 using MyLibraryFront.Data;
 using MyLibraryFront.Models;
 
@@ -25,17 +26,20 @@ namespace MyLibraryFront.Pages.Books
 
         public async Task<IActionResult> OnGetAsync(int? id)
         {
+            
             if (id == null)
             {
                 return NotFound();
             }
 
             var book =  await _context.books.FirstOrDefaultAsync(m => m.Id == id);
+            
             if (book == null)
             {
                 return NotFound();
             }
             Book = book;
+            
             return Page();
         }
 
@@ -43,6 +47,7 @@ namespace MyLibraryFront.Pages.Books
         // For more information, see https://aka.ms/RazorPagesCRUD.
         public async Task<IActionResult> OnPostAsync()
         {
+            
             if (!ModelState.IsValid)
             {
                 return Page();
@@ -65,7 +70,7 @@ namespace MyLibraryFront.Pages.Books
                     throw;
                 }
             }
-
+            
             return RedirectToPage("./Index");
         }
 

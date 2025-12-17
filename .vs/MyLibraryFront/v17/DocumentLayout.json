@@ -3,36 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\LOPO\\source\\repos\\MyLibraryFront\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2E88875C-A797-476E-BF9E-6392F136EFBB}|MyLibraryFront\\MyLibraryFront.csproj|c:\\users\\lopo\\source\\repos\\mylibraryfront\\mylibraryfront\\pages\\books\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2E88875C-A797-476E-BF9E-6392F136EFBB}|MyLibraryFront\\MyLibraryFront.csproj|solutionrelative:mylibraryfront\\pages\\books\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2E88875C-A797-476E-BF9E-6392F136EFBB}|MyLibraryFront\\MyLibraryFront.csproj|c:\\users\\lopo\\source\\repos\\mylibraryfront\\mylibraryfront\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{2E88875C-A797-476E-BF9E-6392F136EFBB}|MyLibraryFront\\MyLibraryFront.csproj|solutionrelative:mylibraryfront\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2E88875C-A797-476E-BF9E-6392F136EFBB}|MyLibraryFront\\MyLibraryFront.csproj|c:\\users\\lopo\\source\\repos\\mylibraryfront\\mylibraryfront\\pages\\jigsaws\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{2E88875C-A797-476E-BF9E-6392F136EFBB}|MyLibraryFront\\MyLibraryFront.csproj|solutionrelative:mylibraryfront\\pages\\jigsaws\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2E88875C-A797-476E-BF9E-6392F136EFBB}|MyLibraryFront\\MyLibraryFront.csproj|c:\\users\\lopo\\source\\repos\\mylibraryfront\\mylibraryfront\\pages\\jigsaws\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{2E88875C-A797-476E-BF9E-6392F136EFBB}|MyLibraryFront\\MyLibraryFront.csproj|solutionrelative:mylibraryfront\\pages\\jigsaws\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2E88875C-A797-476E-BF9E-6392F136EFBB}|MyLibraryFront\\MyLibraryFront.csproj|c:\\users\\lopo\\source\\repos\\mylibraryfront\\mylibraryfront\\pages\\jigsaws\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2E88875C-A797-476E-BF9E-6392F136EFBB}|MyLibraryFront\\MyLibraryFront.csproj|solutionrelative:mylibraryfront\\pages\\jigsaws\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2E88875C-A797-476E-BF9E-6392F136EFBB}|MyLibraryFront\\MyLibraryFront.csproj|c:\\users\\lopo\\source\\repos\\mylibraryfront\\mylibraryfront\\pages\\books\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{2E88875C-A797-476E-BF9E-6392F136EFBB}|MyLibraryFront\\MyLibraryFront.csproj|solutionrelative:mylibraryfront\\pages\\books\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{2E88875C-A797-476E-BF9E-6392F136EFBB}|MyLibraryFront\\MyLibraryFront.csproj|c:\\users\\lopo\\source\\repos\\mylibraryfront\\mylibraryfront\\pages\\books\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2E88875C-A797-476E-BF9E-6392F136EFBB}|MyLibraryFront\\MyLibraryFront.csproj|solutionrelative:mylibraryfront\\pages\\books\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2E88875C-A797-476E-BF9E-6392F136EFBB}|MyLibraryFront\\MyLibraryFront.csproj|c:\\users\\lopo\\source\\repos\\mylibraryfront\\mylibraryfront\\pages\\jigsaws\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2E88875C-A797-476E-BF9E-6392F136EFBB}|MyLibraryFront\\MyLibraryFront.csproj|solutionrelative:mylibraryfront\\pages\\jigsaws\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2E88875C-A797-476E-BF9E-6392F136EFBB}|MyLibraryFront\\MyLibraryFront.csproj|c:\\users\\lopo\\source\\repos\\mylibraryfront\\mylibraryfront\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E88875C-A797-476E-BF9E-6392F136EFBB}|MyLibraryFront\\MyLibraryFront.csproj|solutionrelative:mylibraryfront\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{2E88875C-A797-476E-BF9E-6392F136EFBB}|MyLibraryFront\\MyLibraryFront.csproj|c:\\users\\lopo\\source\\repos\\mylibraryfront\\mylibraryfront\\pages\\books\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -41,6 +17,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{2E88875C-A797-476E-BF9E-6392F136EFBB}|MyLibraryFront\\MyLibraryFront.csproj|c:\\users\\lopo\\source\\repos\\mylibraryfront\\mylibraryfront\\pages\\books\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{2E88875C-A797-476E-BF9E-6392F136EFBB}|MyLibraryFront\\MyLibraryFront.csproj|solutionrelative:mylibraryfront\\pages\\books\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E88875C-A797-476E-BF9E-6392F136EFBB}|MyLibraryFront\\MyLibraryFront.csproj|c:\\users\\lopo\\source\\repos\\mylibraryfront\\mylibraryfront\\pages\\books\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2E88875C-A797-476E-BF9E-6392F136EFBB}|MyLibraryFront\\MyLibraryFront.csproj|solutionrelative:mylibraryfront\\pages\\books\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{2E88875C-A797-476E-BF9E-6392F136EFBB}|MyLibraryFront\\MyLibraryFront.csproj|c:\\users\\lopo\\source\\repos\\mylibraryfront\\mylibraryfront\\data\\mylibraryfrontcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -58,156 +38,89 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\LOPO\\source\\repos\\MyLibraryFront\\MyLibraryFront\\Pages\\Books\\Index.cshtml",
-              "RelativeDocumentMoniker": "MyLibraryFront\\Pages\\Books\\Index.cshtml",
-              "ToolTip": "C:\\Users\\LOPO\\source\\repos\\MyLibraryFront\\MyLibraryFront\\Pages\\Books\\Index.cshtml",
-              "RelativeToolTip": "MyLibraryFront\\Pages\\Books\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-21T06:43:07.297Z",
-              "IsPinned": true
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\LOPO\\source\\repos\\MyLibraryFront\\MyLibraryFront\\Pages\\jigsaws\\Index.cshtml",
-              "RelativeDocumentMoniker": "MyLibraryFront\\Pages\\jigsaws\\Index.cshtml",
-              "ToolTip": "C:\\Users\\LOPO\\source\\repos\\MyLibraryFront\\MyLibraryFront\\Pages\\jigsaws\\Index.cshtml",
-              "RelativeToolTip": "MyLibraryFront\\Pages\\jigsaws\\Index.cshtml",
-              "ViewState": "AgIAAFcAAAAAAAAAAAAAAGsAAAA5AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-20T12:12:43.602Z",
-              "IsPinned": true,
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
               "Title": "Index.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\LOPO\\source\\repos\\MyLibraryFront\\MyLibraryFront\\Pages\\Books\\Index.cshtml.cs",
               "RelativeDocumentMoniker": "MyLibraryFront\\Pages\\Books\\Index.cshtml.cs",
               "ToolTip": "C:\\Users\\LOPO\\source\\repos\\MyLibraryFront\\MyLibraryFront\\Pages\\Books\\Index.cshtml.cs",
               "RelativeToolTip": "MyLibraryFront\\Pages\\Books\\Index.cshtml.cs",
-              "ViewState": "AgIAABwAAAAAAAAAAAAxwCYAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAuwEUAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-21T06:43:03.262Z",
-              "IsPinned": true,
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Index.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\LOPO\\source\\repos\\MyLibraryFront\\MyLibraryFront\\Pages\\jigsaws\\Index.cshtml.cs",
-              "RelativeDocumentMoniker": "MyLibraryFront\\Pages\\jigsaws\\Index.cshtml.cs",
-              "ToolTip": "C:\\Users\\LOPO\\source\\repos\\MyLibraryFront\\MyLibraryFront\\Pages\\jigsaws\\Index.cshtml.cs",
-              "RelativeToolTip": "MyLibraryFront\\Pages\\jigsaws\\Index.cshtml.cs",
-              "ViewState": "AgIAABwAAAAAAAAAAAAuwCYAAABAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-24T06:51:56.862Z",
-              "IsPinned": true,
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Create.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\LOPO\\source\\repos\\MyLibraryFront\\MyLibraryFront\\Pages\\Books\\Create.cshtml.cs",
-              "RelativeDocumentMoniker": "MyLibraryFront\\Pages\\Books\\Create.cshtml.cs",
-              "ToolTip": "C:\\Users\\LOPO\\source\\repos\\MyLibraryFront\\MyLibraryFront\\Pages\\Books\\Create.cshtml.cs",
-              "RelativeToolTip": "MyLibraryFront\\Pages\\Books\\Create.cshtml.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAAAowCUAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-25T11:08:20.504Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Edit.cshtml",
-              "DocumentMoniker": "C:\\Users\\LOPO\\source\\repos\\MyLibraryFront\\MyLibraryFront\\Pages\\Books\\Edit.cshtml",
-              "RelativeDocumentMoniker": "MyLibraryFront\\Pages\\Books\\Edit.cshtml",
-              "ToolTip": "C:\\Users\\LOPO\\source\\repos\\MyLibraryFront\\MyLibraryFront\\Pages\\Books\\Edit.cshtml",
-              "RelativeToolTip": "MyLibraryFront\\Pages\\Books\\Edit.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-24T08:15:24.443Z",
+              "WhenOpened": "2025-12-17T07:45:11.846Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Edit.cshtml",
-              "DocumentMoniker": "C:\\Users\\LOPO\\source\\repos\\MyLibraryFront\\MyLibraryFront\\Pages\\jigsaws\\Edit.cshtml",
-              "RelativeDocumentMoniker": "MyLibraryFront\\Pages\\jigsaws\\Edit.cshtml",
-              "ToolTip": "C:\\Users\\LOPO\\source\\repos\\MyLibraryFront\\MyLibraryFront\\Pages\\jigsaws\\Edit.cshtml",
-              "RelativeToolTip": "MyLibraryFront\\Pages\\jigsaws\\Edit.cshtml",
-              "ViewState": "AgIAABwAAAAAAAAAAAASwCkAAAAAAAAAAAAAAA==",
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\LOPO\\source\\repos\\MyLibraryFront\\MyLibraryFront\\Pages\\Books\\Index.cshtml",
+              "RelativeDocumentMoniker": "MyLibraryFront\\Pages\\Books\\Index.cshtml",
+              "ToolTip": "C:\\Users\\LOPO\\source\\repos\\MyLibraryFront\\MyLibraryFront\\Pages\\Books\\Index.cshtml",
+              "RelativeToolTip": "MyLibraryFront\\Pages\\Books\\Index.cshtml",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAAG0AAABRAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-24T07:47:29.485Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Edit.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\LOPO\\source\\repos\\MyLibraryFront\\MyLibraryFront\\Pages\\Books\\Edit.cshtml.cs",
-              "RelativeDocumentMoniker": "MyLibraryFront\\Pages\\Books\\Edit.cshtml.cs",
-              "ToolTip": "C:\\Users\\LOPO\\source\\repos\\MyLibraryFront\\MyLibraryFront\\Pages\\Books\\Edit.cshtml.cs",
-              "RelativeToolTip": "MyLibraryFront\\Pages\\Books\\Edit.cshtml.cs",
-              "ViewState": "AgIAACkAAAAAAAAAAAAwwC4AAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-24T08:28:22.508Z",
+              "WhenOpened": "2025-12-17T07:44:57.342Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\LOPO\\source\\repos\\MyLibraryFront\\MyLibraryFront\\Pages\\Books\\Edit.cshtml",
+              "RelativeDocumentMoniker": "MyLibraryFront\\Pages\\Books\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\LOPO\\source\\repos\\MyLibraryFront\\MyLibraryFront\\Pages\\Books\\Edit.cshtml",
+              "RelativeToolTip": "MyLibraryFront\\Pages\\Books\\Edit.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAASwC8AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T11:26:24.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "Edit.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\LOPO\\source\\repos\\MyLibraryFront\\MyLibraryFront\\Pages\\jigsaws\\Edit.cshtml.cs",
-              "RelativeDocumentMoniker": "MyLibraryFront\\Pages\\jigsaws\\Edit.cshtml.cs",
-              "ToolTip": "C:\\Users\\LOPO\\source\\repos\\MyLibraryFront\\MyLibraryFront\\Pages\\jigsaws\\Edit.cshtml.cs",
-              "RelativeToolTip": "MyLibraryFront\\Pages\\jigsaws\\Edit.cshtml.cs",
-              "ViewState": "AgIAACYAAAAAAAAAAAAwwEAAAAAMAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\LOPO\\source\\repos\\MyLibraryFront\\MyLibraryFront\\Pages\\Books\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "MyLibraryFront\\Pages\\Books\\Edit.cshtml.cs",
+              "ToolTip": "C:\\Users\\LOPO\\source\\repos\\MyLibraryFront\\MyLibraryFront\\Pages\\Books\\Edit.cshtml.cs",
+              "RelativeToolTip": "MyLibraryFront\\Pages\\Books\\Edit.cshtml.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAowCQAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-24T07:46:50.804Z",
+              "WhenOpened": "2025-12-16T11:26:15.032Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\LOPO\\source\\repos\\MyLibraryFront\\MyLibraryFront\\Pages\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "MyLibraryFront\\Pages\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\LOPO\\source\\repos\\MyLibraryFront\\MyLibraryFront\\Pages\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "MyLibraryFront\\Pages\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAABkAAAAAAAAAAAAuwCgAAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-20T08:35:45.945Z",
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\LOPO\\source\\repos\\MyLibraryFront\\MyLibraryFront\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "MyLibraryFront\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\LOPO\\source\\repos\\MyLibraryFront\\MyLibraryFront\\Models\\Book.cs",
+              "RelativeToolTip": "MyLibraryFront\\Models\\Book.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T07:40:26.102Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 5,
               "Title": "MyLibraryFrontContext.cs",
               "DocumentMoniker": "C:\\Users\\LOPO\\source\\repos\\MyLibraryFront\\MyLibraryFront\\Data\\MyLibraryFrontContext.cs",
               "RelativeDocumentMoniker": "MyLibraryFront\\Data\\MyLibraryFrontContext.cs",
               "ToolTip": "C:\\Users\\LOPO\\source\\repos\\MyLibraryFront\\MyLibraryFront\\Data\\MyLibraryFrontContext.cs",
               "RelativeToolTip": "MyLibraryFront\\Data\\MyLibraryFrontContext.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-20T08:48:54.4Z"
+              "WhenOpened": "2025-11-20T08:48:54.4Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 6,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\LOPO\\source\\repos\\MyLibraryFront\\MyLibraryFront\\Program.cs",
               "RelativeDocumentMoniker": "MyLibraryFront\\Program.cs",
